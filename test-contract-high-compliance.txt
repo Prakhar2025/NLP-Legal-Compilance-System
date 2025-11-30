@@ -1,0 +1,18 @@
+Comprehensive Service Agreement
+
+This Service Agreement is entered into between MegaCorp Inc. and ServiceProvider LLC.
+
+PAYMENT TERMS:
+Service fees of $100,000 are due within 45 days of invoice via wire transfer or certified check. Late payments incur a 2.5% monthly penalty fee.
+
+TERMINATION:
+Either party may terminate this agreement with 90 days written notice for convenience or immediately for cause including material breach, non-payment exceeding 30 days, or violation of confidentiality obligations. Termination procedures require written notification via registered mail.
+
+CONFIDENTIALITY:
+All proprietary information, trade secrets, customer data, and business strategies shared between parties shall remain confidential for 5 years post-termination. Exceptions include information that becomes publicly available through no fault of receiving party or information independently developed without use of confidential materials.
+
+LIABILITY:
+Each party's liability is limited to the total fees paid under this agreement. Both parties exclude liability for indirect, consequential, or punitive damages. Mutual indemnification applies for third-party claims arising from each party's negligent acts.
+
+INTELLECTUAL PROPERTY:
+ServiceProvider acknowledges MegaCorp's ownership of all proprietary software and trademarks. ServiceProvider grants MegaCorp a non-exclusive license to use any work product created under this agreement. Both parties agree to protect against intellectual property infringement and notify each other of any suspected violations.

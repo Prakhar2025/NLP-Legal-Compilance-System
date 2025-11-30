@@ -1,0 +1,62 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+.eggs/
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+.env.local
+.env.*.local
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.log
+
+# Build outputs
+dist/
+build/
+.cache/
+.pytest_cache/
+
+# Test coverage
+htmlcov/
+.coverage
+.coverage.*
+
+# Production builds
+/dist
+/build
+*.tar.gz
+
+# OS
+.DS_Store
+Thumbs.db
+*.exe
+
+# Flask
+instance/
+.webassets-cache
+
+# Miscellaneous
+.env
+*.bak
+*.tmp
+.pytest_cache/

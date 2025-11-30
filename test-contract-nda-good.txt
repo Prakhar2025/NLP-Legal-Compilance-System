@@ -1,0 +1,21 @@
+Non-Disclosure Agreement - Innovation Labs
+
+This NDA governs disclosure of confidential information between Innovation Labs and Potential Partner.
+
+CONFIDENTIAL INFORMATION DEFINITION:
+Confidential information includes technical specifications, research data, prototypes, financial information, customer lists, and any information marked as "Confidential" or "Proprietary".
+
+DURATION:
+Confidentiality obligations remain in effect for 7 years from the date of disclosure.
+
+EXCEPTIONS:
+Information publicly available, independently developed without use of confidential information, or required to be disclosed by court order is excluded.
+
+TERMINATION:
+Either party may terminate this NDA with 60 days written notice.
+
+LIABILITY:
+No liability for consequential damages. Each party liable only for direct damages up to $100,000.
+
+INTELLECTUAL PROPERTY:
+No transfer of intellectual property rights. Each party retains ownership of their respective IP.

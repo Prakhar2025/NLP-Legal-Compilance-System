@@ -1,0 +1,17 @@
+Employment Agreement - TechStart Inc.
+
+Employee: Sarah Johnson
+Position: Senior Developer
+Salary: $95,000 annually, paid monthly via direct deposit
+
+TERMINATION CONDITIONS:
+Employment may be terminated by employee with 4 weeks written notice or by company with 2 weeks notice for any reason. Immediate termination for cause includes theft, misconduct, or breach of confidentiality agreement.
+
+CONFIDENTIAL INFORMATION:
+Employee agrees to maintain confidentiality of all proprietary algorithms, customer databases, and business plans for 3 years after employment ends. Public information and employee's general skills are excluded from confidentiality.
+
+LIABILITY AND INDEMNIFICATION:
+Company liability limited to statutory minimums. Employee liable for damages caused by willful misconduct.
+
+INTELLECTUAL PROPERTY:
+All software code, inventions, and innovations developed during employment belong to TechStart Inc. Employee retains rights to pre-existing personal projects.
